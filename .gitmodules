@@ -1,0 +1,3 @@
+[submodule "ch66_exploit_glitch_pico/picoglitcher/pico-sdk"]
+	path = ch66_exploit_glitch_pico/picoglitcher/pico-sdk
+	url = https://github.com/raspberrypi/pico-sdk.git
